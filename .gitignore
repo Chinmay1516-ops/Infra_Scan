@@ -1,0 +1,10 @@
+# Python environment
+venv/
+__pycache__/
+
+# Secret Keys and Credentials
+serviceAccountKey.json
+.env
+
+# AI Models (Too large for GitHub)
+*.pt
